@@ -1,8 +1,8 @@
-# skeleton-docker 💀🐳 #
+# cvdupdate-docker 💀🐳 #
 
-[![GitHub Build Status](https://github.com/cisagov/skeleton-docker/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-docker/actions/workflows/build.yml)
-[![License](https://img.shields.io/github/license/cisagov/skeleton-docker)](https://spdx.org/licenses/)
-[![CodeQL](https://github.com/cisagov/skeleton-docker/workflows/CodeQL/badge.svg)](https://github.com/cisagov/skeleton-docker/actions/workflows/codeql-analysis.yml)
+[![GitHub Build Status](https://github.com/cisagov/cvdupdate-docker/workflows/build/badge.svg)](https://github.com/cisagov/cvdupdate-docker/actions/workflows/build.yml)
+[![License](https://img.shields.io/github/license/cisagov/cvdupdate-docker)](https://spdx.org/licenses/)
+[![CodeQL](https://github.com/cisagov/cvdupdate-docker/workflows/CodeQL/badge.svg)](https://github.com/cisagov/cvdupdate-docker/actions/workflows/codeql-analysis.yml)
 
 ## Docker Image ##
 
@@ -33,7 +33,7 @@ docker run cisagov/example:0.2.2+build.1
 
     ```yaml
     ---
-    name: skeleton-docker
+    name: cvdupdate-docker
 
     services:
       example:
@@ -74,7 +74,7 @@ environment variables.  See the
 
     ```yaml
     ---
-    name: skeleton-docker
+    name: cvdupdate-docker
 
     secrets:
       quote_txt:
