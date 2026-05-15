@@ -94,13 +94,11 @@ COPY --from=compile-stage --chown=${CISA_USER}:${CISA_GROUP} ${VIRTUAL_ENV} ${VI
 RUN ln -fs "$(command -v python3)" "${VIRTUAL_ENV}"/bin/python3
 ENV PATH="${VIRTUAL_ENV}/bin:$PATH"
 
-###
-# Prepare to run
-###
-ENV ECHO_MESSAGE="Hello World from Dockerfile"
+# Install required system packages
+RUN apk --no-cache add \
+    aws-cli=2.32.7-r0
+
 WORKDIR ${CISA_HOME}
 USER ${CISA_USER}:${CISA_GROUP}
-EXPOSE 8080/tcp
-VOLUME ["/var/log"]
-ENTRYPOINT ["example"]
-CMD ["--log-level", "DEBUG", "8", "2"]
+VOLUME ["/var/clamav/cvds"]
+ENTRYPOINT ["/bin/ash", "entrypoint.sh"]

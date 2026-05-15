@@ -5,8 +5,8 @@ name = "pypi"
 
 # List any Python dependencies for the image here
 [packages]
-# This should match the version of the image
-example = {file = "https://github.com/cisagov/skeleton-python-library/archive/v0.2.2.tar.gz"}
+# This is the oldest version tested against
+cvdupdate = ">=1.2.0"
 
 # This version should match the version of Python in the image
 [requires]
